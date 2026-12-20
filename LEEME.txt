@@ -1,0 +1,28 @@
+CARTONET - SITIO v3 (diseño tipo Gemini con tu contenido real)
+================================================================
+
+1) SUBIR A GITHUB PAGES
+   - Crea un repositorio llamado:  cartonet   (minúsculas, SIN punto al final)
+   - Sube TODO el contenido de esta carpeta (index.html, css/, fonts/, img/, favicon.svg, robots.txt, sitemap.xml).
+   - Settings > Pages > Branch: main / (root) > Save.
+   - Tu sitio quedará en: https://juanvega22.github.io/cartonet/
+
+2) FORMULARIO DE CORREO (opcional pero recomendado)
+   - Entra a https://web3forms.com, escribe cartonet195@gmail.com y copia la "Access Key" (es pública por diseño).
+   - Abre index.html, busca  web3formsKey: ''  y pega la clave entre las comillas.
+   - Sin clave, el botón "Enviar por correo" abre la app de correo del visitante (funciona igual).
+
+3) WHATSAPP
+   - El número NO aparece en el texto de la página. Solo está dentro del enlace que abre WhatsApp
+     (buscar  whatsapp:  en el bloque CONFIG de index.html). Cualquiera que vea el código fuente podría verlo.
+
+4) NOTAS
+   - Las fuentes (Plus Jakarta Sans e Inter) y los estilos están incluidos localmente: no depende de ningún CDN.
+   - Para cambiar textos, edita index.html. Si agregas clases nuevas de Tailwind, hay que recompilar css/styles.css.
+   - Cuando tengas cifras reales de impacto, o un video de Vega Films, se agregan en las secciones Impacto y Alianza.
+
+CAMBIOS DE LA VERSIÓN 4
+   - Capturas nuevas de EcoAcción San Roque (diseño nuevo) en el marco de "Proyecto insignia".
+   - "Proyectos en territorio": se quitó el mockup de computador y celular del diseño viejo; ahora muestra datos reales de la plataforma.
+   - "Evidencia fotográfica": mismo formato que la galería de EcoAcción (filtros, tarjetas y visor con flechas), con las 9 fotos reales.
+   - Los botones "Visitar EcoAcción San Roque" abren https://juanvega22.github.io/ecoaccion-san-roque/ (funciona cuando el repositorio de EcoAcción se llame exactamente ecoaccion-san-roque).

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://juanvega22.github.io/cartonet/sitemap.xml

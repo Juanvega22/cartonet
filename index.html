@@ -1,0 +1,1264 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cartonet | Soluciones tecnológicas aplicadas al medio ambiente</title>
+
+  <!-- SEO & Metadatos -->
+  <meta name="description" content="Cartonet identifica problemáticas ambientales reales y las convierte en herramientas digitales que educan, sensibilizan y transforman comunidades. En alianza con Vega Films." />
+  <meta name="author" content="Cartonet" />
+  <meta name="theme-color" content="#0D2818" />
+  <link rel="canonical" href="https://juanvega22.github.io/cartonet/" />
+
+  <!-- Open Graph / WhatsApp / Redes Sociales -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Cartonet" />
+  <meta property="og:locale" content="es_CO" />
+  <meta property="og:url" content="https://juanvega22.github.io/cartonet/" />
+  <meta property="og:title" content="Cartonet | Tecnología, Innovación y Sostenibilidad" />
+  <meta property="og:description" content="Transformamos desafíos ambientales reales en soluciones tecnológicas que educan, conectan y documentan el cambio." />
+  <meta property="og:image" content="https://juanvega22.github.io/cartonet/img/og-cover.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Logo de Cartonet y dos personas elaborando un folleto con material reutilizado" />
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Cartonet | Soluciones tecnológicas ambientales" />
+  <meta name="twitter:description" content="Herramientas digitales, acción física y documentación audiovisual para el cuidado del medio ambiente." />
+  <meta name="twitter:image" content="https://juanvega22.github.io/cartonet/img/og-cover.jpg" />
+
+  <!-- Favicon: logo oficial de Cartonet -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png" />
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"Cartonet","url":"https://juanvega22.github.io/cartonet/","logo":"https://juanvega22.github.io/cartonet/img/cartonet-logo.svg","description":"Emprendimiento de soluciones tecnológicas aplicadas al medio ambiente.","founder":[{"@type":"Person","name":"Duván Hernández"},{"@type":"Person","name":"Jesús Vega"}],"sameAs":["https://www.instagram.com/car_tonet"]}
+  </script>
+
+  <!-- Fuentes propias (Plus Jakarta Sans + Inter) y estilos compilados: no dependen de ningún servicio externo -->
+  <link rel="preload" href="fonts/plus-jakarta-sans-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body class="bg-alabaster text-charcoal selection:bg-emeraldBrand/15 selection:text-forest overflow-x-hidden">
+
+  <!-- =========================================================
+       1. NAVBAR FIJO
+  ========================================================== -->
+  <header class="sticky top-0 z-50 w-full bg-alabaster/90 backdrop-blur-md border-b border-borderSoft">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+
+        <!-- Logo oficial de Cartonet -->
+        <a href="#inicio" class="flex items-center min-h-[44px] focus:outline-none focus-visible:ring-2 focus-visible:ring-emeraldBrand rounded-lg" aria-label="Cartonet, ir al inicio">
+          <img src="img/cartonet-logo-nav.svg" alt="Cartonet" width="165" height="40" class="h-9 sm:h-10 w-auto" />
+        </a>
+
+        <!-- Navegación Desktop -->
+        <nav class="hidden lg:flex items-center gap-7" aria-label="Navegación principal">
+          <a href="#proyectos" class="text-sm font-medium text-slateMuted hover:text-forest transition-colors py-2">Proyectos</a>
+          <a href="#servicios" class="text-sm font-medium text-slateMuted hover:text-forest transition-colors py-2">Servicios</a>
+          <a href="#proceso" class="text-sm font-medium text-slateMuted hover:text-forest transition-colors py-2">Proceso</a>
+          <a href="#impacto" class="text-sm font-medium text-slateMuted hover:text-forest transition-colors py-2">Impacto</a>
+          <a href="#nosotros" class="text-sm font-medium text-slateMuted hover:text-forest transition-colors py-2">Nosotros</a>
+          <a href="#alianza" class="text-sm font-medium text-slateMuted hover:text-forest transition-colors py-2">Alianza</a>
+        </nav>
+
+        <!-- Acciones derecha Desktop -->
+        <div class="hidden lg:flex items-center gap-3">
+          <a href="https://www.instagram.com/car_tonet" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Cartonet (@car_tonet)" class="w-11 h-11 rounded-xl border border-borderSoft bg-white flex items-center justify-center text-slateMuted hover:text-forest hover:border-forest/30 transition-all">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+            </svg>
+          </a>
+          <a href="#contacto" class="inline-flex items-center justify-center h-11 px-5 rounded-xl bg-emeraldBrand text-white text-sm font-semibold hover:bg-forest transition-colors shadow-sm">
+            Hablemos
+          </a>
+        </div>
+
+        <!-- Botón Menú Móvil (mínimo 44x44px) -->
+        <button id="mobile-menu-btn" type="button" class="lg:hidden w-11 h-11 rounded-xl border border-borderSoft bg-white flex items-center justify-center text-forest hover:bg-alabaster transition-colors" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mobile-menu">
+          <svg id="icon-menu-open" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" x2="20" y1="7" y2="7" />
+            <line x1="4" x2="20" y1="12" y2="12" />
+            <line x1="4" x2="20" y1="17" y2="17" />
+          </svg>
+          <svg id="icon-menu-close" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- Menú Desplegable Móvil -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-borderSoft shadow-soft">
+      <nav class="px-4 pt-2 pb-5 space-y-1" aria-label="Navegación móvil">
+        <a href="#proyectos" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-charcoal hover:bg-alabaster hover:text-emeraldBrand">Proyectos</a>
+        <a href="#servicios" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-charcoal hover:bg-alabaster hover:text-emeraldBrand">Servicios</a>
+        <a href="#proceso" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-charcoal hover:bg-alabaster hover:text-emeraldBrand">Proceso</a>
+        <a href="#impacto" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-charcoal hover:bg-alabaster hover:text-emeraldBrand">Impacto</a>
+        <a href="#nosotros" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-charcoal hover:bg-alabaster hover:text-emeraldBrand">Nosotros</a>
+        <a href="#alianza" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-charcoal hover:bg-alabaster hover:text-emeraldBrand">Alianza</a>
+        <div class="pt-3 flex items-center gap-3 px-2">
+          <a href="#contacto" class="mobile-nav-link flex-1 inline-flex items-center justify-center h-12 rounded-xl bg-emeraldBrand text-white font-semibold text-sm hover:bg-forest transition-colors">
+            Hablemos de tu proyecto
+          </a>
+          <a href="https://www.instagram.com/car_tonet" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Cartonet" class="w-12 h-12 rounded-xl border border-borderSoft flex items-center justify-center text-forest">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+            </svg>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- =========================================================
+         2. HERO
+    ========================================================== -->
+    <section class="relative pt-12 pb-16 sm:pt-16 sm:pb-24 lg:pt-20 lg:pb-28 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+          <!-- Columna Izquierda -->
+          <div class="lg:col-span-6 space-y-7">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-borderSoft shadow-card">
+              <span class="w-2 h-2 rounded-full bg-emeraldBright"></span>
+              <span class="text-xs sm:text-sm font-semibold tracking-wide text-forest">Tecnología · Innovación · Sostenibilidad</span>
+            </div>
+
+            <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[3.35rem] leading-[1.08] tracking-tight text-forest">
+              Transformamos desafíos ambientales en <span class="text-emeraldBrand">soluciones tecnológicas</span>
+            </h1>
+
+            <p class="text-base sm:text-lg text-slateMuted leading-relaxed max-w-xl">
+              Cartonet identifica problemáticas ambientales reales y las convierte en herramientas digitales que educan, sensibilizan y transforman comunidades.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-1">
+              <a href="#proyectos" class="inline-flex items-center justify-center gap-2 h-12 sm:h-14 px-6 rounded-xl bg-emeraldBrand text-white font-semibold text-base hover:bg-forest transition-all shadow-soft">
+                Ver proyectos
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+              </a>
+              <a href="#contacto" class="inline-flex items-center justify-center gap-2 h-12 sm:h-14 px-6 rounded-xl bg-white border border-borderSoft text-forest font-semibold text-base hover:border-forest/40 hover:bg-alabaster transition-all">
+                Hablemos de tu proyecto
+              </a>
+            </div>
+
+            <!-- Franja de 3 pilares -->
+            <div class="pt-4 border-t border-borderSoft grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div class="flex items-start gap-2.5">
+                <span class="mt-0.5 text-emeraldBrand shrink-0">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2" /><path d="M12 18h.01" /></svg>
+                </span>
+                <div>
+                  <p class="text-sm font-semibold text-forest">Tecnología útil</p>
+                  <p class="text-xs text-slateMuted">Pensada para el celular y el territorio.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-2.5">
+                <span class="mt-0.5 text-emeraldBrand shrink-0">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4" /><path d="m16.2 7.8 2.9-2.9" /><path d="M18 12h4" /><path d="m16.2 16.2 2.9 2.9" /><path d="M12 18v4" /><path d="m4.9 19.1 2.9-2.9" /><path d="M2 12h4" /><path d="m4.9 4.9 2.9 2.9" /></svg>
+                </span>
+                <div>
+                  <p class="text-sm font-semibold text-forest">Innovación accesible</p>
+                  <p class="text-xs text-slateMuted">Objetos físicos de bajo costo + web.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-2.5">
+                <span class="mt-0.5 text-emeraldBrand shrink-0">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" /><path d="m9 12 2 2 4-4" /></svg>
+                </span>
+                <div>
+                  <p class="text-sm font-semibold text-forest">Sostenibilidad real</p>
+                  <p class="text-xs text-slateMuted">Con evidencias, sin cifras infladas.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Columna Derecha: marco de navegador con captura REAL de EcoAcción San Roque -->
+          <div class="lg:col-span-6 relative">
+            <div class="bg-white rounded-2xl border border-borderSoft shadow-soft overflow-hidden">
+              <div class="px-4 py-3 bg-alabaster border-b border-borderSoft flex items-center justify-between gap-3">
+                <div class="flex items-center gap-1.5" aria-hidden="true">
+                  <span class="w-2.5 h-2.5 rounded-full bg-slate-300"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-slate-300"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-slate-300"></span>
+                </div>
+                <div class="flex-1 max-w-xs mx-auto bg-white border border-borderSoft rounded-lg px-3 py-1 text-[11px] font-medium text-slateMuted text-center truncate">
+                  juanvega22.github.io/ecoaccion-san-roque
+                </div>
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-50 border border-emerald-200 text-[11px] font-semibold text-emeraldBrand">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emeraldBright animate-pulse"></span>
+                  Activo
+                </span>
+              </div>
+
+              <div class="p-5 sm:p-6 bg-gradient-to-br from-white via-alabaster/60 to-emerald-50/40 space-y-5">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div>
+                    <p class="text-xs font-semibold uppercase tracking-wider text-emeraldBrand">Proyecto insignia</p>
+                    <h2 class="font-display font-bold text-xl text-forest">EcoAcción San Roque</h2>
+                  </div>
+                  <span class="inline-flex items-center gap-1.5 text-xs font-medium text-slateMuted bg-white px-3 py-1.5 rounded-lg border border-borderSoft">
+                    <svg class="w-3.5 h-3.5 text-emeraldBrand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="3" /></svg>
+                    Sahagún, Córdoba
+                  </span>
+                </div>
+
+                <a href="https://juanvega22.github.io/ecoaccion-san-roque/" target="_blank" rel="noopener noreferrer" class="block rounded-xl overflow-hidden border border-borderSoft shadow-card hover:shadow-soft transition-shadow" aria-label="Abrir EcoAcción San Roque en una pestaña nueva">
+                  <img src="img/ecoaccion-vista.jpg" width="1280" height="720" alt="Vista real de EcoAcción San Roque: eslogan Pequeñas acciones, grandes cambios y buscador ¿Esto se puede reciclar?" class="w-full aspect-video object-cover object-top" fetchpriority="high" />
+                </a>
+
+                <div class="bg-forest text-white rounded-xl p-4 flex items-center justify-between gap-4">
+                  <div class="flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center text-emerald-400 shrink-0">
+                      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M22 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /></svg>
+                    </div>
+                    <div>
+                      <p class="text-xs font-semibold text-emerald-300">Enfoque Físico + Digital</p>
+                      <p class="text-xs text-white/80">Folletos de material reutilizado con QR que abren la guía web.</p>
+                    </div>
+                  </div>
+                  <a href="https://juanvega22.github.io/ecoaccion-san-roque/" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center min-h-[44px] text-xs font-semibold text-white bg-emeraldBrand hover:bg-emeraldBright px-3.5 rounded-lg transition-colors">
+                    Visitar
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Insignia flotante -->
+            <div class="hidden sm:flex items-center gap-2 bg-white border border-borderSoft shadow-soft rounded-xl px-3.5 py-2.5 absolute -bottom-4 -left-4">
+              <span class="w-7 h-7 rounded-lg bg-forest text-emerald-400 flex items-center justify-center">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="5" height="5" x="3" y="3" rx="1" /><rect width="5" height="5" x="16" y="3" rx="1" /><rect width="5" height="5" x="3" y="16" rx="1" /><path d="M21 16h-3a2 2 0 0 0-2 2v3M21 21v.01M12 7v3a2 2 0 0 1-2 2H7M3 12h.01M12 3h.01M12 16v.01M16 12h1M21 12v.01M12 21v-1" /></svg>
+              </span>
+              <div>
+                <p class="text-[11px] font-bold text-forest leading-tight">Físico + Digital</p>
+                <p class="text-[10px] text-slateMuted leading-tight">Cartón reutilizado + código QR</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. PROYECTOS
+    ========================================================== -->
+    <section id="proyectos" class="py-16 sm:py-24 bg-white border-y border-borderSoft">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="max-w-2xl mb-12 reveal">
+          <p class="text-xs font-bold uppercase tracking-widest text-emeraldBrand mb-2">Evidencia en acción</p>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-forest tracking-tight">Proyectos en territorio</h2>
+          <p class="mt-3 text-base text-slateMuted leading-relaxed">
+            Cada iniciativa conserva su propia identidad, nace de una problemática local verificada y cuenta con su propio espacio web para crecer de forma independiente.
+          </p>
+        </div>
+
+        <!-- Tarjeta Destacada: EcoAcción San Roque -->
+        <article class="bg-alabaster rounded-3xl border border-borderSoft overflow-hidden shadow-card reveal">
+          <div class="grid grid-cols-1 lg:grid-cols-12">
+
+            <!-- Lado visual -->
+            <div class="lg:col-span-6 p-6 sm:p-8 lg:p-10 bg-forest text-white relative flex flex-col justify-between bg-grid-forest">
+              <div class="flex items-center justify-between gap-2 mb-6">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-xs font-semibold text-emerald-300">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                  Activo
+                </span>
+                <span class="text-xs text-white/70 font-medium">Caso 01</span>
+              </div>
+
+              <div class="my-2">
+                <p class="text-xs font-bold uppercase tracking-widest text-emerald-300">Lo que ofrece la plataforma</p>
+                <div class="mt-4 grid grid-cols-2 gap-3"><div class="rounded-2xl bg-white/10 border border-white/15 p-4"><p class="font-display font-extrabold text-3xl text-white">20</p><p class="mt-1 text-xs sm:text-sm text-white/80 leading-snug">micro-talleres con evaluación</p></div><div class="rounded-2xl bg-white/10 border border-white/15 p-4"><p class="font-display font-extrabold text-3xl text-white">59</p><p class="mt-1 text-xs sm:text-sm text-white/80 leading-snug">ideas para reutilizar</p></div><div class="rounded-2xl bg-white/10 border border-white/15 p-4"><p class="font-display font-extrabold text-3xl text-white">9</p><p class="mt-1 text-xs sm:text-sm text-white/80 leading-snug">guías para preparar materiales</p></div><div class="rounded-2xl bg-white/10 border border-white/15 p-4"><p class="font-display font-extrabold text-3xl text-white">Gratis</p><p class="mt-1 text-xs sm:text-sm text-white/80 leading-snug">sin correo ni costo</p></div></div>
+              </div>
+
+              <p class="mt-6 text-xs text-white/75">
+                Se abre desde el código QR de cada folleto, en cualquier celular y sin instalar nada.
+              </p>
+            </div>
+
+            <!-- Lado contenido -->
+            <div class="lg:col-span-6 p-6 sm:p-8 lg:p-10 flex flex-col justify-between space-y-6">
+              <div class="space-y-4">
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1 rounded-lg bg-white border border-borderSoft text-xs font-semibold text-forest">Plataforma Web</span>
+                  <span class="px-3 py-1 rounded-lg bg-white border border-borderSoft text-xs font-semibold text-forest">Reciclaje</span>
+                  <span class="px-3 py-1 rounded-lg bg-white border border-borderSoft text-xs font-semibold text-forest">Comunidad</span>
+                </div>
+
+                <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-forest">EcoAcción San Roque</h3>
+                <p class="flex items-center gap-1.5 text-sm text-slateMuted">
+                  <svg class="w-4 h-4 text-emeraldBrand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="3" /></svg>
+                  San Roque, Sahagún, Córdoba, Colombia
+                </p>
+
+                <div class="space-y-3 pt-1">
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-emeraldBrand">Problemática</p>
+                    <p class="text-sm sm:text-base text-slateMuted mt-1 leading-relaxed">
+                      Disposición inadecuada de residuos y necesidad de fortalecer la cultura ambiental de los habitantes del barrio San Roque.
+                    </p>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-emeraldBrand">Solución implementada</p>
+                    <p class="text-sm sm:text-base text-slateMuted mt-1 leading-relaxed">
+                      Un micrositio educativo e interactivo que se abre desde un código QR en folletos hechos con material reutilizado, sin instalación y accesible desde cualquier celular. Se puede leer sin cuenta; con una cuenta gratuita cada vecino guarda su progreso, sube fotos y aparece en el ranking.
+                    </p>
+                  </div>
+                </div>
+
+                <ul class="flex flex-wrap gap-2 pt-1">
+                  <li class="px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-xs font-semibold text-emeraldBrand">Guía “Aprende a reciclar”</li>
+                  <li class="px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-xs font-semibold text-emeraldBrand">20 microtalleres</li>
+                  <li class="px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-xs font-semibold text-emeraldBrand">Medidor del estado del ambiente</li>
+                  <li class="px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-xs font-semibold text-emeraldBrand">Ranking comunitario</li>
+                </ul>
+              </div>
+
+              <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                <a href="https://juanvega22.github.io/ecoaccion-san-roque/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 h-12 px-5 rounded-xl bg-emeraldBrand text-white text-sm font-semibold hover:bg-forest transition-colors">
+                  Visitar EcoAcción San Roque
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /><polyline points="15 3 21 3 21 9" /><line x1="10" x2="21" y1="14" y2="3" /></svg>
+                </a>
+                <button type="button" id="open-case-modal" class="inline-flex items-center justify-center gap-2 h-12 px-5 rounded-xl bg-white border border-borderSoft text-forest text-sm font-semibold hover:border-forest/40 transition-colors" aria-haspopup="dialog">
+                  Ver detalle del caso
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></svg>
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </article>
+
+        <!-- Evidencia fotográfica (mismo formato que la galería de EcoAcción) -->
+        <div class="mt-10 reveal" id="galeria-evidencia">
+          <h3 class="font-display font-bold text-xl text-forest">Evidencia fotográfica</h3>
+          <p class="mt-1.5 text-sm text-slateMuted max-w-2xl">Fotografías propias de la etapa de diagnóstico y de las acciones del proyecto: los residuos mal dispuestos que dieron origen a EcoAcción y la elaboración de los folletos con QR. Toca una foto para verla en grande.</p>
+          <div class="mt-5 flex flex-wrap gap-2" role="group" aria-label="Filtrar fotos por categoría"><button type="button" data-c="Todas" aria-pressed="true" class="gal-chip min-h-[44px] px-4 rounded-xl border text-sm font-bold transition-colors bg-forest text-white border-forest">Todas</button><button type="button" data-c="Antes" aria-pressed="false" class="gal-chip min-h-[44px] px-4 rounded-xl border text-sm font-bold transition-colors bg-white text-forest border-borderSoft hover:bg-alabaster">Antes</button><button type="button" data-c="Acciones ECOACCIÓN" aria-pressed="false" class="gal-chip min-h-[44px] px-4 rounded-xl border text-sm font-bold transition-colors bg-white text-forest border-borderSoft hover:bg-alabaster">Acciones ECOACCIÓN</button></div>
+          <ul id="gal-lista" class="mt-4 grid gap-3 grid-cols-2 lg:grid-cols-3"><li data-cat="Antes"><button type="button" data-i="0" class="gal-foto group relative block w-full aspect-[4/3] rounded-2xl overflow-hidden border border-borderSoft bg-alabaster shadow-card focus:outline-none focus-visible:ring-2 focus-visible:ring-emeraldBrand"><img src="img/galeria/foto-01.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Contenedor desbordado y bolsas en el suelo" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" /><span class="absolute inset-x-0 bottom-0 p-3 pt-10 bg-gradient-to-t from-black/75 to-transparent text-left"><span class="block text-[11px] font-extrabold uppercase tracking-wide text-emerald-200">Antes</span><span class="block text-sm font-bold text-white leading-snug">Contenedor desbordado y bolsas en el suelo</span></span></button></li><li data-cat="Antes"><button type="button" data-i="1" class="gal-foto group relative block w-full aspect-[4/3] rounded-2xl overflow-hidden border border-borderSoft bg-alabaster shadow-card focus:outline-none focus-visible:ring-2 focus-visible:ring-emeraldBrand"><img src="img/galeria/foto-02.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Cartón y plásticos tirados en lote" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" /><span class="absolute inset-x-0 bottom-0 p-3 pt-10 bg-gradient-to-t from-black/75 to-transparent text-left"><span class="block text-[11px] font-extrabold uppercase tracking-wide text-emerald-200">Antes</span><span class="block text-sm font-bold text-white leading-snug">Cartón y plásticos tirados en lote</span></span></button></li><li data-cat="Antes"><button type="button" data-i="2" class="gal-foto group relative block w-full aspect-[4/3] rounded-2xl overflow-hidden border border-borderSoft bg-alabaster shadow-card focus:outline-none focus-visible:ring-2 focus-visible:ring-emeraldBrand"><img src="img/galeria/foto-03.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Bolsas de residuos en un andén" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" /><span class="absolute inset-x-0 bottom-0 p-3 pt-10 bg-gradient-to-t from-black/75 to-transparent text-left"><span class="block text-[11px] font-extrabold uppercase tracking-wide text-emerald-200">Antes</span><span class="block text-sm font-bold text-white leading-snug">Bolsas de residuos en un andén</span></span></button></li><li data-cat="Antes"><button type="button" data-i="3" class="gal-foto group relative block w-full aspect-[4/3] rounded-2xl overflow-hidden border border-borderSoft bg-alabaster shadow-card focus:outline-none focus-visible:ring-2 focus-visible:ring-emeraldBrand"><img src="img/galeria/foto-04.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Bolsas junto al muro de una cancha" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" /><span class="absolute inset-x-0 bottom-0 p-3 pt-10 bg-gradient-to-t from-black/75 to-transparent text-left"><span class="block text-[11px] font-extrabold uppercase tracking-wide text-emerald-200">Antes</span><span class="block text-sm font-bold text-white leading-snug">Bolsas junto al muro de una cancha</span></span></button></li><li data-cat="Antes"><button type="button" data-i="4" class="gal-foto group relative block w-full aspect-[4/3] rounded-2xl overflow-hidden border border-borderSoft bg-alabaster shadow-card focus:outline-none focus-visible:ring-2 focus-visible:ring-emeraldBrand"><img src="img/galeria/foto-05.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Cartón y plásticos bajo un árbol" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" /><span class="absolute inset-x-0 bottom-0 p-3 pt-10 bg-gradient-to-t from-black/75 to-transparent text-left"><span class="block text-[11px] font-extrabold uppercase tracking-wide text-emerald-200">Antes</span><span class="block text-sm font-bold text-white leading-snug">Cartón y plásticos bajo un árbol</span></span></button></li><li data-cat="Antes"><button type="button" data-i="5" class="gal-foto group relative block w-full aspect-[4/3] rounded-2xl overflow-hidden border border-borderSoft bg-alabaster shadow-card focus:outline-none focus-visible:ring-2 focus-visible:ring-emeraldBrand"><img src="img/galeria/foto-06.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Contenedor de orgánicos con otros materiales" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" /><span class="absolute inset-x-0 bottom-0 p-3 pt-10 bg-gradient-to-t from-black/75 to-transparent text-left"><span class="block text-[11px] font-extrabold uppercase tracking-wide text-emerald-200">Antes</span><span class="block text-sm font-bold text-white leading-snug">Contenedor de orgánicos con otros materiales</span></span></button></li><li data-cat="Acciones ECOACCIÓN"><button type="button" data-i="6" class="gal-foto group relative block w-full aspect-[4/3] rounded-2xl overflow-hidden border border-borderSoft bg-alabaster shadow-card focus:outline-none focus-visible:ring-2 focus-visible:ring-emeraldBrand"><img src="img/galeria/foto-07.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Elaboración de folletos con material reutilizado" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" /><span class="absolute inset-x-0 bottom-0 p-3 pt-10 bg-gradient-to-t from-black/75 to-transparent text-left"><span class="block text-[11px] font-extrabold uppercase tracking-wide text-emerald-200">Acciones ECOACCIÓN</span><span class="block text-sm font-bold text-white leading-snug">Elaboración de folletos con material reutilizado</span></span></button></li><li data-cat="Acciones ECOACCIÓN"><button type="button" data-i="7" class="gal-foto group relative block w-full aspect-[4/3] rounded-2xl overflow-hidden border border-borderSoft bg-alabaster shadow-card focus:outline-none focus-visible:ring-2 focus-visible:ring-emeraldBrand"><img src="img/galeria/foto-08.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Armado de los folletos" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" /><span class="absolute inset-x-0 bottom-0 p-3 pt-10 bg-gradient-to-t from-black/75 to-transparent text-left"><span class="block text-[11px] font-extrabold uppercase tracking-wide text-emerald-200">Acciones ECOACCIÓN</span><span class="block text-sm font-bold text-white leading-snug">Armado de los folletos</span></span></button></li><li data-cat="Acciones ECOACCIÓN"><button type="button" data-i="8" class="gal-foto group relative block w-full aspect-[4/3] rounded-2xl overflow-hidden border border-borderSoft bg-alabaster shadow-card focus:outline-none focus-visible:ring-2 focus-visible:ring-emeraldBrand"><img src="img/galeria/foto-09.jpg" width="675" height="900" loading="lazy" decoding="async" alt="Folleto con código QR" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" /><span class="absolute inset-x-0 bottom-0 p-3 pt-10 bg-gradient-to-t from-black/75 to-transparent text-left"><span class="block text-[11px] font-extrabold uppercase tracking-wide text-emerald-200">Acciones ECOACCIÓN</span><span class="block text-sm font-bold text-white leading-snug">Folleto con código QR</span></span></button></li></ul>
+        </div>
+
+        <!-- Invitación al siguiente proyecto -->
+        <div class="mt-10 rounded-2xl border-2 border-dashed border-borderSoft bg-alabaster/60 p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 reveal">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-white border border-borderSoft flex items-center justify-center text-emeraldBrand shrink-0">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="M12 5v14" /></svg>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-lg text-forest">¿Tu comunidad, colegio o empresa tiene un reto ambiental?</h3>
+              <p class="text-sm text-slateMuted mt-1">Diseñemos el próximo caso real de Cartonet adaptado a tu territorio, con su propia identidad y dirección web.</p>
+            </div>
+          </div>
+          <a href="#contacto" class="w-full md:w-auto inline-flex items-center justify-center h-12 px-6 rounded-xl bg-forest text-white text-sm font-semibold hover:bg-emeraldBrand transition-colors shrink-0">
+            Proponer un proyecto
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. SERVICIOS (los 10 servicios reales de Cartonet)
+    ========================================================== -->
+    <section id="servicios" class="py-16 sm:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="max-w-2xl mb-8 reveal">
+          <p class="text-xs font-bold uppercase tracking-widest text-emeraldBrand mb-2">Qué hacemos</p>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-forest tracking-tight">
+            Soluciones prácticas para colegios, comunidades y organizaciones
+          </h2>
+          <p class="mt-3 text-base text-slateMuted leading-relaxed">
+            Combinamos diseño web, pedagogía ambiental y producción audiovisual para resolver problemas concretos.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-2.5 mb-10 reveal" aria-label="A quién servimos">
+          <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-borderSoft text-sm font-semibold text-forest shadow-card">Comunidades</span>
+          <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-borderSoft text-sm font-semibold text-forest shadow-card">Colegios</span>
+          <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-borderSoft text-sm font-semibold text-forest shadow-card">Organizaciones</span>
+          <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-borderSoft text-sm font-semibold text-forest shadow-card">Empresas</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+          <!-- 1 -->
+          <div class="bg-white rounded-2xl border border-borderSoft p-6 shadow-card hover:shadow-soft hover:border-emeraldBrand/30 transition-all flex flex-col justify-between reveal">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emeraldBrand flex items-center justify-center mb-5">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="14" x="3" y="4" rx="2" /><line x1="8" x2="16" y1="21" y2="21" /><line x1="12" x2="12" y1="18" y2="21" /></svg>
+              </div>
+              <h3 class="font-display font-bold text-lg text-forest">Plataformas web ambientales</h3>
+              <p class="mt-2.5 text-sm text-slateMuted leading-relaxed">Diseñamos y publicamos sitios y micrositios para causas ambientales.</p>
+            </div>
+            <details class="mt-5 pt-3 border-t border-borderSoft">
+              <summary class="svc-sum text-xs font-semibold text-emeraldBrand">Para qué sirve</summary>
+              <p class="mt-2 text-sm text-slateMuted"><strong class="text-forest">Necesidad:</strong> comunidades y organizaciones sin presencia digital para sus programas.</p>
+              <p class="mt-1.5 text-sm text-slateMuted"><strong class="text-forest">Beneficio:</strong> información clara, accesible desde el celular y fácil de actualizar.</p>
+            </details>
+          </div>
+
+          <!-- 2 -->
+          <div class="bg-white rounded-2xl border border-borderSoft p-6 shadow-card hover:shadow-soft hover:border-emeraldBrand/30 transition-all flex flex-col justify-between reveal">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emeraldBrand flex items-center justify-center mb-5">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7z" /><path d="m2 17 10 5 10-5M2 12l10 5 10-5" /></svg>
+              </div>
+              <h3 class="font-display font-bold text-lg text-forest">Soluciones digitales interactivas</h3>
+              <p class="mt-2.5 text-sm text-slateMuted leading-relaxed">Creamos evaluaciones, simuladores, mapas y juegos educativos.</p>
+            </div>
+            <details class="mt-5 pt-3 border-t border-borderSoft">
+              <summary class="svc-sum text-xs font-semibold text-emeraldBrand">Para qué sirve</summary>
+              <p class="mt-2 text-sm text-slateMuted"><strong class="text-forest">Necesidad:</strong> contenidos estáticos que no logran participación.</p>
+              <p class="mt-1.5 text-sm text-slateMuted"><strong class="text-forest">Beneficio:</strong> participación activa y aprendizaje que se puede medir.</p>
+            </details>
+          </div>
+
+          <!-- 3 -->
+          <div class="bg-white rounded-2xl border border-borderSoft p-6 shadow-card hover:shadow-soft hover:border-emeraldBrand/30 transition-all flex flex-col justify-between reveal">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emeraldBrand flex items-center justify-center mb-5">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" /><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" /></svg>
+              </div>
+              <h3 class="font-display font-bold text-lg text-forest">Educación y sensibilización ambiental</h3>
+              <p class="mt-2.5 text-sm text-slateMuted leading-relaxed">Elaboramos talleres y contenidos prácticos.</p>
+            </div>
+            <details class="mt-5 pt-3 border-t border-borderSoft">
+              <summary class="svc-sum text-xs font-semibold text-emeraldBrand">Para qué sirve</summary>
+              <p class="mt-2 text-sm text-slateMuted"><strong class="text-forest">Necesidad:</strong> poca información práctica para actuar.</p>
+              <p class="mt-1.5 text-sm text-slateMuted"><strong class="text-forest">Beneficio:</strong> hábitos concretos en el hogar y el barrio.</p>
+            </details>
+          </div>
+
+          <!-- 4 -->
+          <div class="bg-white rounded-2xl border border-borderSoft p-6 shadow-card hover:shadow-soft hover:border-emeraldBrand/30 transition-all flex flex-col justify-between reveal">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emeraldBrand flex items-center justify-center mb-5">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3z" /><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6" /></svg>
+              </div>
+              <h3 class="font-display font-bold text-lg text-forest">Campañas digitales de conciencia ambiental</h3>
+              <p class="mt-2.5 text-sm text-slateMuted leading-relaxed">Diseñamos mensajes, piezas gráficas y calendarios para redes.</p>
+            </div>
+            <details class="mt-5 pt-3 border-t border-borderSoft">
+              <summary class="svc-sum text-xs font-semibold text-emeraldBrand">Para qué sirve</summary>
+              <p class="mt-2 text-sm text-slateMuted"><strong class="text-forest">Necesidad:</strong> mensajes ambientales que no llegan o no se entienden.</p>
+              <p class="mt-1.5 text-sm text-slateMuted"><strong class="text-forest">Beneficio:</strong> mayor alcance con un mensaje coherente.</p>
+            </details>
+          </div>
+
+          <!-- 5 -->
+          <div class="bg-white rounded-2xl border border-borderSoft p-6 shadow-card hover:shadow-soft hover:border-emeraldBrand/30 transition-all flex flex-col justify-between reveal">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emeraldBrand flex items-center justify-center mb-5">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z" /></svg>
+              </div>
+              <h3 class="font-display font-bold text-lg text-forest">Herramientas tecnológicas para comunidades</h3>
+              <p class="mt-2.5 text-sm text-slateMuted leading-relaxed">Conectamos lo físico con lo digital con códigos QR, formularios y paneles sencillos.</p>
+            </div>
+            <details class="mt-5 pt-3 border-t border-borderSoft">
+              <summary class="svc-sum text-xs font-semibold text-emeraldBrand">Para qué sirve</summary>
+              <p class="mt-2 text-sm text-slateMuted"><strong class="text-forest">Necesidad:</strong> falta de canales de bajo costo para informar.</p>
+              <p class="mt-1.5 text-sm text-slateMuted"><strong class="text-forest">Beneficio:</strong> acceso inmediato desde un folleto o cartel.</p>
+            </details>
+          </div>
+
+          <!-- 6 -->
+          <div class="bg-white rounded-2xl border border-borderSoft p-6 shadow-card hover:shadow-soft hover:border-emeraldBrand/30 transition-all flex flex-col justify-between reveal">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emeraldBrand flex items-center justify-center mb-5">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.9 4.4 11 8l3.6 1.1L11 10.2 9.9 14 8.8 10.2 5.2 9.1 8.8 8zM18 14l.6 2 2 .6-2 .6-.6 2-.6-2-2-.6 2-.6zM5 17l.5 1.5L7 19l-1.5.5L5 21l-.5-1.5L3 19l1.5-.5z" /></svg>
+              </div>
+              <h3 class="font-display font-bold text-lg text-forest">Innovación y sostenibilidad</h3>
+              <p class="mt-2.5 text-sm text-slateMuted leading-relaxed">Acompañamos ideas desde el diagnóstico hasta el prototipo.</p>
+            </div>
+            <details class="mt-5 pt-3 border-t border-borderSoft">
+              <summary class="svc-sum text-xs font-semibold text-emeraldBrand">Para qué sirve</summary>
+              <p class="mt-2 text-sm text-slateMuted"><strong class="text-forest">Necesidad:</strong> ideas ambientales sin ruta técnica.</p>
+              <p class="mt-1.5 text-sm text-slateMuted"><strong class="text-forest">Beneficio:</strong> una solución viable y documentada.</p>
+            </details>
+          </div>
+
+          <!-- 7 -->
+          <div class="bg-white rounded-2xl border border-borderSoft p-6 shadow-card hover:shadow-soft hover:border-emeraldBrand/30 transition-all flex flex-col justify-between reveal">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emeraldBrand flex items-center justify-center mb-5">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12h4M8 10v4M15 13h.01M18 11h.01" /><rect width="20" height="12" x="2" y="6" rx="6" /></svg>
+              </div>
+              <h3 class="font-display font-bold text-lg text-forest">Experiencias digitales educativas</h3>
+              <p class="mt-2.5 text-sm text-slateMuted leading-relaxed">Aplicamos gamificación y narrativa visual al aprendizaje.</p>
+            </div>
+            <details class="mt-5 pt-3 border-t border-borderSoft">
+              <summary class="svc-sum text-xs font-semibold text-emeraldBrand">Para qué sirve</summary>
+              <p class="mt-2 text-sm text-slateMuted"><strong class="text-forest">Necesidad:</strong> educar sin aburrir.</p>
+              <p class="mt-1.5 text-sm text-slateMuted"><strong class="text-forest">Beneficio:</strong> aprendizaje que se recuerda.</p>
+            </details>
+          </div>
+
+          <!-- 8 -->
+          <div class="bg-white rounded-2xl border border-borderSoft p-6 shadow-card hover:shadow-soft hover:border-emeraldBrand/30 transition-all flex flex-col justify-between reveal">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emeraldBrand flex items-center justify-center mb-5">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 8-6 4 6 4V8Z" /><rect width="14" height="12" x="2" y="6" rx="2" ry="2" /></svg>
+              </div>
+              <h3 class="font-display font-bold text-lg text-forest">Producción audiovisual profesional</h3>
+              <p class="mt-2.5 text-sm text-slateMuted leading-relaxed">Video, fotografía, dron y cámara 360°, con equipo profesional, junto a nuestro aliado Vega Films.</p>
+            </div>
+            <details class="mt-5 pt-3 border-t border-borderSoft">
+              <summary class="svc-sum text-xs font-semibold text-emeraldBrand">Para qué sirve</summary>
+              <p class="mt-2 text-sm text-slateMuted"><strong class="text-forest">Necesidad:</strong> proyectos ambientales que no logran contar su historia ni mostrar evidencias con calidad.</p>
+              <p class="mt-1.5 text-sm text-slateMuted"><strong class="text-forest">Beneficio:</strong> piezas visuales claras y atractivas para redes, presentaciones y campañas.</p>
+            </details>
+          </div>
+
+          <!-- 9 (ancho doble en escritorio) -->
+          <div class="lg:col-span-2 bg-white rounded-2xl border border-borderSoft p-6 shadow-card hover:shadow-soft hover:border-emeraldBrand/30 transition-all flex flex-col justify-between reveal">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emeraldBrand flex items-center justify-center mb-5">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z" /><circle cx="12" cy="10" r="3" /></svg>
+              </div>
+              <h3 class="font-display font-bold text-lg text-forest">Diagnóstico ambiental participativo</h3>
+              <p class="mt-2.5 text-sm text-slateMuted leading-relaxed">Registramos fotográficamente el antes y el después y mapeamos puntos críticos.</p>
+            </div>
+            <details class="mt-5 pt-3 border-t border-borderSoft">
+              <summary class="svc-sum text-xs font-semibold text-emeraldBrand">Para qué sirve</summary>
+              <p class="mt-2 text-sm text-slateMuted"><strong class="text-forest">Necesidad:</strong> problemáticas sin evidencia visual.</p>
+              <p class="mt-1.5 text-sm text-slateMuted"><strong class="text-forest">Beneficio:</strong> decisiones basadas en lo que se observa.</p>
+            </details>
+          </div>
+
+          <!-- 10 (ancho doble en escritorio) -->
+          <div class="lg:col-span-2 bg-white rounded-2xl border border-borderSoft p-6 shadow-card hover:shadow-soft hover:border-emeraldBrand/30 transition-all flex flex-col justify-between reveal">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emeraldBrand flex items-center justify-center mb-5">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="5" height="5" x="3" y="3" rx="1" /><rect width="5" height="5" x="16" y="3" rx="1" /><rect width="5" height="5" x="3" y="16" rx="1" /><path d="M21 16h-3a2 2 0 0 0-2 2v3M21 21v.01M12 7v3a2 2 0 0 1-2 2H7M3 12h.01M12 3h.01M12 16v.01M16 12h1M21 12v.01M12 21v-1" /></svg>
+              </div>
+              <h3 class="font-display font-bold text-lg text-forest">Materiales con QR hechos con material reutilizado</h3>
+              <p class="mt-2.5 text-sm text-slateMuted leading-relaxed">Producimos folletos y señalética con cartón y papel reutilizado.</p>
+            </div>
+            <details class="mt-5 pt-3 border-t border-borderSoft">
+              <summary class="svc-sum text-xs font-semibold text-emeraldBrand">Para qué sirve</summary>
+              <p class="mt-2 text-sm text-slateMuted"><strong class="text-forest">Necesidad:</strong> comunicación impresa costosa o desechable.</p>
+              <p class="mt-1.5 text-sm text-slateMuted"><strong class="text-forest">Beneficio:</strong> piezas de bajo costo que enseñan con el ejemplo.</p>
+            </details>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. CÓMO TRABAJAMOS + LO QUE NOS DIFERENCIA
+    ========================================================== -->
+    <section id="proceso" class="py-16 sm:py-24 bg-white border-y border-borderSoft">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+
+        <div>
+          <div class="max-w-2xl mb-12 reveal">
+            <p class="text-xs font-bold uppercase tracking-widest text-emeraldBrand mb-2">Metodología</p>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-forest tracking-tight">Cómo trabajamos</h2>
+            <p class="mt-3 text-base text-slateMuted">Un proceso claro, cercano y sin complicaciones desde el diagnóstico hasta la medición.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="relative bg-alabaster rounded-2xl border border-borderSoft p-6 reveal">
+              <span class="font-display font-extrabold text-3xl text-emeraldBrand/30">01</span>
+              <h3 class="font-display font-bold text-lg text-forest mt-2">Diagnóstico en territorio</h3>
+              <p class="text-sm text-slateMuted mt-2 leading-relaxed">Visitamos el lugar, escuchamos a la comunidad y registramos el problema ambiental con evidencias reales.</p>
+            </div>
+            <div class="relative bg-alabaster rounded-2xl border border-borderSoft p-6 reveal">
+              <span class="font-display font-extrabold text-3xl text-emeraldBrand/30">02</span>
+              <h3 class="font-display font-bold text-lg text-forest mt-2">Diseño físico + digital</h3>
+              <p class="text-sm text-slateMuted mt-2 leading-relaxed">Creamos soluciones accesibles que unen elementos físicos de bajo costo, como folletos con QR, y herramientas web.</p>
+            </div>
+            <div class="relative bg-alabaster rounded-2xl border border-borderSoft p-6 reveal">
+              <span class="font-display font-extrabold text-3xl text-emeraldBrand/30">03</span>
+              <h3 class="font-display font-bold text-lg text-forest mt-2">Lanzamiento y documentación</h3>
+              <p class="text-sm text-slateMuted mt-2 leading-relaxed">Ponemos en marcha la plataforma y registramos el proceso con foto y video junto a Vega Films.</p>
+            </div>
+            <div class="relative bg-alabaster rounded-2xl border border-borderSoft p-6 reveal">
+              <span class="font-display font-extrabold text-3xl text-emeraldBrand/30">04</span>
+              <h3 class="font-display font-bold text-lg text-forest mt-2">Medición y seguimiento</h3>
+              <p class="text-sm text-slateMuted mt-2 leading-relaxed">Evaluamos resultados con datos transparentes, con fecha y fuente verificable.</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="max-w-2xl mb-10 reveal">
+            <p class="text-xs font-bold uppercase tracking-widest text-emeraldBrand mb-2">Nuestro enfoque</p>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-forest tracking-tight">Lo que nos diferencia</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-6 gap-5">
+            <div class="md:col-span-2 bg-alabaster rounded-2xl border border-borderSoft p-6 reveal">
+              <div class="w-10 h-10 rounded-xl bg-white border border-borderSoft text-emeraldBrand flex items-center justify-center mb-4">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg>
+              </div>
+              <h3 class="font-display font-bold text-base text-forest">Evidencia real</h3>
+              <p class="text-sm text-slateMuted mt-2 leading-relaxed">Partimos de una problemática real y de evidencias, no de plantillas.</p>
+            </div>
+
+            <div class="md:col-span-2 bg-alabaster rounded-2xl border border-borderSoft p-6 reveal">
+              <div class="w-10 h-10 rounded-xl bg-white border border-borderSoft text-emeraldBrand flex items-center justify-center mb-4">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="5" height="5" x="3" y="3" rx="1" /><rect width="5" height="5" x="16" y="3" rx="1" /><rect width="5" height="5" x="3" y="16" rx="1" /><path d="M21 16h-3a2 2 0 0 0-2 2v3M21 21v.01M12 7v3a2 2 0 0 1-2 2H7M3 12h.01M12 3h.01M12 16v.01M16 12h1M21 12v.01M12 21v-1" /></svg>
+              </div>
+              <h3 class="font-display font-bold text-base text-forest">Lo físico y lo digital</h3>
+              <p class="text-sm text-slateMuted mt-2 leading-relaxed">Unimos objetos físicos de bajo costo con experiencias digitales.</p>
+            </div>
+
+            <div class="md:col-span-2 bg-alabaster rounded-2xl border border-borderSoft p-6 reveal">
+              <div class="w-10 h-10 rounded-xl bg-white border border-borderSoft text-emeraldBrand flex items-center justify-center mb-4">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18M18 17V9M13 17V5M8 17v-3" /></svg>
+              </div>
+              <h3 class="font-display font-bold text-base text-forest">Datos con fuente</h3>
+              <p class="text-sm text-slateMuted mt-2 leading-relaxed">Mostramos datos con fuente y fecha; no inflamos resultados.</p>
+            </div>
+
+            <div class="md:col-span-3 bg-alabaster rounded-2xl border border-borderSoft p-6 reveal">
+              <div class="w-10 h-10 rounded-xl bg-white border border-borderSoft text-emeraldBrand flex items-center justify-center mb-4">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1" /><rect width="7" height="7" x="14" y="3" rx="1" /><rect width="7" height="7" x="14" y="14" rx="1" /><rect width="7" height="7" x="3" y="14" rx="1" /></svg>
+              </div>
+              <h3 class="font-display font-bold text-base text-forest">Identidad propia</h3>
+              <p class="text-sm text-slateMuted mt-2 leading-relaxed">Cada proyecto conserva su propia identidad y puede crecer por separado.</p>
+            </div>
+
+            <div class="md:col-span-3 bg-alabaster rounded-2xl border border-borderSoft p-6 reveal">
+              <div class="w-10 h-10 rounded-xl bg-white border border-borderSoft text-emeraldBrand flex items-center justify-center mb-4">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><polygon points="10 8 16 12 10 16 10 8" /></svg>
+              </div>
+              <h3 class="font-display font-bold text-base text-forest">Producción audiovisual</h3>
+              <p class="text-sm text-slateMuted mt-2 leading-relaxed">Contamos cada proyecto con producción audiovisual profesional, junto a nuestro aliado Vega Films.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. NUESTRO IMPACTO
+    ========================================================== -->
+    <section id="impacto" class="py-16 sm:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="max-w-2xl mb-12 reveal">
+          <p class="text-xs font-bold uppercase tracking-widest text-emeraldBrand mb-2">Propósito medible</p>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-forest tracking-tight">Nuestro impacto</h2>
+          <p class="mt-3 text-base text-slateMuted leading-relaxed">
+            Creemos que el cambio empieza con información clara y acciones pequeñas que se repiten. Estos son los objetivos ambientales que guían nuestro trabajo.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+          <div class="bg-white rounded-2xl border border-borderSoft p-7 shadow-card reveal">
+            <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emeraldBrand flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z" /><path d="M6 12v5c3 3 9 3 12 0v-5" /></svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-forest">Educar</h3>
+            <p class="mt-2 text-sm sm:text-base text-slateMuted leading-relaxed">Que más personas sepan separar, reutilizar y transformar residuos.</p>
+          </div>
+          <div class="bg-white rounded-2xl border border-borderSoft p-7 shadow-card reveal">
+            <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emeraldBrand flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M22 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /></svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-forest">Conectar</h3>
+            <p class="mt-2 text-sm sm:text-base text-slateMuted leading-relaxed">Unir a vecinos, colegios y organizaciones alrededor de una causa ambiental.</p>
+          </div>
+          <div class="bg-white rounded-2xl border border-borderSoft p-7 shadow-card reveal">
+            <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emeraldBrand flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z" /><circle cx="12" cy="13" r="3" /></svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-forest">Documentar</h3>
+            <p class="mt-2 text-sm sm:text-base text-slateMuted leading-relaxed">Registrar el antes y el después con evidencias reales.</p>
+          </div>
+        </div>
+
+        <div class="rounded-2xl bg-emerald-50/80 border border-emerald-200 border-l-4 border-l-emeraldBrand p-6 sm:p-7 flex flex-col sm:flex-row items-start gap-4 reveal" role="note">
+          <div class="w-11 h-11 rounded-xl bg-white text-emeraldBrand flex items-center justify-center shrink-0 shadow-sm">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" /><path d="m9 12 2 2 4-4" /></svg>
+          </div>
+          <div>
+            <h3 class="font-display font-bold text-base sm:text-lg text-forest">Transparencia</h3>
+            <p class="mt-1 text-sm sm:text-base text-slateMuted leading-relaxed">
+              Aún no publicamos cifras de impacto porque no queremos mostrar números que no podamos respaldar. Las publicaremos cuando existan mediciones reales.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. NOSOTROS Y FUNDADORES
+    ========================================================== -->
+    <section id="nosotros" class="py-16 sm:py-24 bg-white border-y border-borderSoft">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          <div class="lg:col-span-5 space-y-4 reveal">
+            <p class="text-xs font-bold uppercase tracking-widest text-emeraldBrand">Quiénes somos</p>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-forest tracking-tight">Tecnología con los pies en el territorio</h2>
+            <p class="text-base text-slateMuted leading-relaxed">
+              Cartonet es un emprendimiento de soluciones tecnológicas aplicadas al medio ambiente. Desarrollamos herramientas digitales y estrategias de sensibilización que ayudan a identificar problemáticas ambientales y a actuar frente a ellas, para que cuidar el entorno sea fácil de entender y de practicar.
+            </p>
+            <p class="text-base text-slateMuted leading-relaxed">
+              Queremos ser un referente regional en soluciones tecnológicas ambientales, con proyectos propios en diversos territorios y con la tecnología siempre al servicio de la gente.
+            </p>
+            <div class="flex flex-wrap gap-2 pt-2" aria-label="Nuestros valores">
+              <span class="px-3 py-1.5 rounded-full bg-alabaster border border-borderSoft text-sm font-semibold text-forest">Innovación útil</span>
+              <span class="px-3 py-1.5 rounded-full bg-alabaster border border-borderSoft text-sm font-semibold text-forest">Sostenibilidad</span>
+              <span class="px-3 py-1.5 rounded-full bg-alabaster border border-borderSoft text-sm font-semibold text-forest">Comunidad</span>
+              <span class="px-3 py-1.5 rounded-full bg-alabaster border border-borderSoft text-sm font-semibold text-forest">Honestidad</span>
+              <span class="px-3 py-1.5 rounded-full bg-alabaster border border-borderSoft text-sm font-semibold text-forest">Aprender haciendo</span>
+              <span class="px-3 py-1.5 rounded-full bg-alabaster border border-borderSoft text-sm font-semibold text-forest">Acceso para todos</span>
+            </div>
+          </div>
+
+          <!-- Fundadores -->
+          <div class="lg:col-span-7 space-y-6 reveal">
+            <div class="rounded-2xl overflow-hidden border border-borderSoft shadow-card bg-alabaster">
+              <img src="img/fundadores.jpg" width="1000" height="1333" loading="lazy" alt="Duván Hernández y Jesús Vega, fundadores de Cartonet, sonriendo con un folleto con código QR y una laptop que muestra la plataforma" class="w-full aspect-[4/3] sm:aspect-[16/10] object-cover object-[50%_30%]" />
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div class="bg-alabaster rounded-2xl border border-borderSoft p-5 shadow-card">
+                <h3 class="font-display font-bold text-lg text-forest">Duván Hernández</h3>
+                <p class="text-xs font-semibold text-emeraldBrand mt-0.5">Cofundador de Cartonet</p>
+              </div>
+              <div class="bg-alabaster rounded-2xl border border-borderSoft p-5 shadow-card">
+                <h3 class="font-display font-bold text-lg text-forest">Jesús Vega</h3>
+                <p class="text-xs font-semibold text-emeraldBrand mt-0.5">Cofundador de Cartonet</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. ALIANZA CARTONET × VEGA FILMS
+    ========================================================== -->
+    <section id="alianza" class="py-16 sm:py-24 bg-forest text-white bg-grid-forest">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="max-w-2xl mb-12 reveal">
+          <p class="text-xs font-bold uppercase tracking-widest text-emerald-400 mb-2">Alianza estratégica</p>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white tracking-tight">Cartonet × Vega Films</h2>
+          <p class="mt-3 text-base text-white/80 leading-relaxed">
+            Unimos tecnología ambiental y producción audiovisual para que cada proyecto funcione en territorio y también se cuente bien.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+          <div class="rounded-2xl bg-forest-light/80 border border-white/10 p-6 sm:p-8 reveal">
+            <span class="inline-block px-3 py-1 rounded-lg bg-emerald-500/15 text-emerald-300 text-xs font-semibold mb-4">Tecnología ambiental</span>
+            <h3 class="font-display font-bold text-2xl text-white">Cartonet</h3>
+            <p class="mt-3 text-sm sm:text-base text-white/80 leading-relaxed">
+              Diagnóstico, diseño y desarrollo de soluciones digitales para el cuidado del medio ambiente: plataformas web, pedagogía ambiental y materiales con QR de bajo costo.
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-forest-light/80 border border-white/10 p-6 sm:p-8 flex flex-col justify-between reveal">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-lg bg-emerald-500/15 text-emerald-300 text-xs font-semibold mb-4">Producción audiovisual</span>
+              <h3 class="font-display font-bold text-2xl text-white">Vega Films</h3>
+              <p class="mt-3 text-sm sm:text-base text-white/80 leading-relaxed">
+                Video, fotografía, dron y cámara 360° para mostrar evidencias reales y contar historias, con equipo profesional.
+              </p>
+            </div>
+            <div class="mt-6">
+              <a href="https://www.instagram.com/vegafilmsprod" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-emerald-400 hover:text-emerald-300 transition-colors min-h-[44px]">
+                Ver Instagram de Vega Films
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Foto del equipo con el folleto y la plataforma -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center reveal">
+          <figure class="lg:col-span-7 relative aspect-video rounded-2xl border border-white/15 overflow-hidden bg-forest-light">
+            <img src="img/fundadores-16x9.jpg" width="1000" height="562" loading="lazy" alt="Los dos fundadores con un folleto con código QR y una laptop con la plataforma" class="w-full h-full object-cover" />
+            <figcaption class="absolute inset-x-0 bottom-0 px-4 pb-3 pt-10 bg-gradient-to-t from-forest/95 to-transparent">
+              <span class="font-display font-bold text-sm text-white">El equipo con el folleto y la plataforma</span>
+            </figcaption>
+          </figure>
+          <div class="lg:col-span-5">
+            <p class="text-sm sm:text-base text-white/80 leading-relaxed">Del folleto con QR a la plataforma web: cada proyecto se diseña, se pone en marcha y se documenta junto a nuestro aliado.</p>
+            <p class="mt-3 text-xs text-white/65">Cuando cada proyecto tenga material de video de Vega Films, se publicará aquí.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         9. CONTACTO
+    ========================================================== -->
+    <section id="contacto" class="py-16 sm:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+          <div class="lg:col-span-5 space-y-6 reveal">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-widest text-emeraldBrand mb-2">Contacto</p>
+              <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-forest tracking-tight leading-tight">
+                ¿Tienes una problemática ambiental en tu comunidad, colegio u organización?
+              </h2>
+              <p class="mt-3 text-base text-slateMuted leading-relaxed">
+                Cuéntanos el reto y diseñemos juntos una solución práctica, accesible y medible.
+              </p>
+            </div>
+
+            <div class="space-y-3 pt-2">
+              <a href="mailto:cartonet195@gmail.com" class="flex items-center gap-4 p-4 rounded-2xl bg-white border border-borderSoft hover:border-emeraldBrand/40 transition-colors">
+                <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emeraldBrand flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>
+                </div>
+                <div class="min-w-0">
+                  <p class="text-xs font-semibold text-slateMuted">Correo</p>
+                  <p class="text-sm font-bold text-forest break-all">cartonet195@gmail.com</p>
+                </div>
+              </a>
+
+              <a href="https://www.instagram.com/car_tonet" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-4 rounded-2xl bg-white border border-borderSoft hover:border-emeraldBrand/40 transition-colors">
+                <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emeraldBrand flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><line x1="17.5" x2="17.51" y1="6.5" y2="6.5" /></svg>
+                </div>
+                <div>
+                  <p class="text-xs font-semibold text-slateMuted">Instagram oficial</p>
+                  <p class="text-sm font-bold text-forest">@car_tonet</p>
+                </div>
+              </a>
+
+              <div class="flex items-center gap-4 p-4 rounded-2xl bg-white border border-borderSoft">
+                <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emeraldBrand flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="3" /></svg>
+                </div>
+                <div>
+                  <p class="text-xs font-semibold text-slateMuted">Ubicación</p>
+                  <p class="text-sm font-bold text-forest">Sahagún, Córdoba · Colombia</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 reveal">
+            <div class="bg-white rounded-3xl border border-borderSoft shadow-soft p-6 sm:p-8">
+
+              <div id="form-feedback" class="hidden mb-6 p-4 rounded-xl text-sm font-medium" role="status" aria-live="polite"></div>
+
+              <form id="contact-form" novalidate class="space-y-5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="nombre" class="block text-sm font-semibold text-forest mb-1.5">Nombre completo *</label>
+                    <input type="text" id="nombre" name="nombre" required autocomplete="name" placeholder="Ej. María Gómez" class="w-full h-12 px-4 rounded-xl bg-alabaster border border-borderSoft text-base text-charcoal placeholder:text-slateMuted/70 focus:outline-none focus:ring-2 focus:ring-emeraldBrand focus:bg-white transition-all" />
+                    <p class="field-error hidden mt-1.5 text-xs text-red-700 font-medium"></p>
+                  </div>
+                  <div>
+                    <label for="contacto-dato" class="block text-sm font-semibold text-forest mb-1.5">Correo o teléfono *</label>
+                    <input type="text" id="contacto-dato" name="contacto" required autocomplete="email" placeholder="Ej. correo@ejemplo.com" class="w-full h-12 px-4 rounded-xl bg-alabaster border border-borderSoft text-base text-charcoal placeholder:text-slateMuted/70 focus:outline-none focus:ring-2 focus:ring-emeraldBrand focus:bg-white transition-all" />
+                    <p class="field-error hidden mt-1.5 text-xs text-red-700 font-medium"></p>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="tipo-proyecto" class="block text-sm font-semibold text-forest mb-1.5">Tipo de proyecto</label>
+                  <select id="tipo-proyecto" name="tipo_proyecto" class="w-full h-12 px-4 rounded-xl bg-alabaster border border-borderSoft text-base text-charcoal focus:outline-none focus:ring-2 focus:ring-emeraldBrand focus:bg-white transition-all">
+                    <option value="Plataforma web ambiental">Plataforma web ambiental</option>
+                    <option value="Campaña de sensibilización digital">Campaña de sensibilización digital</option>
+                    <option value="Taller o educación ambiental">Taller o educación ambiental</option>
+                    <option value="Documentación audiovisual con Vega Films">Documentación audiovisual con Vega Films</option>
+                    <option value="Otro">Otro</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="mensaje" class="block text-sm font-semibold text-forest mb-1.5">Cuéntanos sobre el reto ambiental *</label>
+                  <textarea id="mensaje" name="mensaje" rows="4" required placeholder="Describe brevemente la comunidad, colegio u organización y qué te gustaría lograr..." class="w-full p-4 rounded-xl bg-alabaster border border-borderSoft text-base text-charcoal placeholder:text-slateMuted/70 focus:outline-none focus:ring-2 focus:ring-emeraldBrand focus:bg-white transition-all resize-y"></textarea>
+                  <p class="field-error hidden mt-1.5 text-xs text-red-700 font-medium"></p>
+                </div>
+
+                <!-- Campo trampa anti-spam (invisible para personas) -->
+                <input type="text" name="botcheck" id="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" class="absolute -left-[9999px] w-px h-px opacity-0" />
+
+                <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
+                  <button type="submit" id="btn-submit-email" class="sm:flex-1 inline-flex items-center justify-center gap-2 h-12 px-6 rounded-xl bg-emeraldBrand text-white text-sm font-semibold hover:bg-forest transition-colors shadow-sm disabled:opacity-60">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z" /><path d="M22 2 11 13" /></svg>
+                    Enviar por correo
+                  </button>
+                  <button type="button" id="btn-whatsapp" class="sm:flex-1 inline-flex items-center justify-center gap-2 h-12 px-6 rounded-xl bg-white border-2 border-emeraldBrand text-emeraldBrand text-sm font-semibold hover:bg-emerald-50 transition-colors">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" /></svg>
+                    Escribir por WhatsApp
+                  </button>
+                </div>
+                <p class="text-xs text-slateMuted">Usamos tus datos solo para responderte sobre tu proyecto.</p>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       10. FOOTER
+  ========================================================== -->
+  <footer class="bg-forest text-white border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-8 border-b border-white/10">
+        <div class="md:col-span-5">
+          <a href="#inicio" class="inline-flex items-center min-h-[44px]" aria-label="Cartonet, ir al inicio">
+            <img src="img/cartonet-logo-claro.svg" alt="Cartonet" width="173" height="42" loading="lazy" class="h-10 w-auto" />
+          </a>
+          <p class="mt-3 text-sm text-white/75 max-w-xs">Soluciones tecnológicas aplicadas al medio ambiente. Innovación que cuida el entorno.</p>
+          <p class="mt-2 text-sm text-white/75 max-w-xs">Producción audiovisual en alianza con Vega Films.</p>
+        </div>
+
+        <nav class="md:col-span-3" aria-label="Enlaces del pie de página">
+          <p class="text-xs font-bold uppercase tracking-widest text-emerald-300 mb-3">Navegación</p>
+          <ul class="space-y-0.5 text-sm text-white/80">
+            <li><a href="#proyectos" class="inline-flex items-center min-h-[44px] hover:text-emerald-300 transition-colors">Proyectos</a></li>
+            <li><a href="#servicios" class="inline-flex items-center min-h-[44px] hover:text-emerald-300 transition-colors">Servicios</a></li>
+            <li><a href="#proceso" class="inline-flex items-center min-h-[44px] hover:text-emerald-300 transition-colors">Proceso</a></li>
+            <li><a href="#impacto" class="inline-flex items-center min-h-[44px] hover:text-emerald-300 transition-colors">Impacto</a></li>
+            <li><a href="#nosotros" class="inline-flex items-center min-h-[44px] hover:text-emerald-300 transition-colors">Nosotros</a></li>
+            <li><a href="#alianza" class="inline-flex items-center min-h-[44px] hover:text-emerald-300 transition-colors">Alianza</a></li>
+            <li><a href="#contacto" class="inline-flex items-center min-h-[44px] hover:text-emerald-300 transition-colors">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <div class="md:col-span-4">
+          <p class="text-xs font-bold uppercase tracking-widest text-emerald-300 mb-3">Enlaces</p>
+          <ul class="space-y-0.5 text-sm text-white/80">
+            <li><a href="https://juanvega22.github.io/ecoaccion-san-roque/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center min-h-[44px] hover:text-emerald-300 transition-colors">EcoAcción San Roque</a></li>
+            <li><a href="https://www.instagram.com/car_tonet" target="_blank" rel="noopener noreferrer" class="inline-flex items-center min-h-[44px] hover:text-emerald-300 transition-colors">Instagram Cartonet</a></li>
+            <li><a href="https://www.instagram.com/vegafilmsprod" target="_blank" rel="noopener noreferrer" class="inline-flex items-center min-h-[44px] hover:text-emerald-300 transition-colors">Instagram Vega Films</a></li>
+            <li><a href="mailto:cartonet195@gmail.com" class="inline-flex items-center min-h-[44px] hover:text-emerald-300 transition-colors break-all">cartonet195@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/70">
+        <p>© 2026 Cartonet. Todos los derechos reservados.</p>
+        <p>En alianza estratégica con Vega Films.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       MODAL: DETALLE DEL CASO ECOACCIÓN SAN ROQUE (contenido estático en el HTML)
+  ========================================================== -->
+  <!-- Visor de fotos -->
+  <div id="lb" class="fixed inset-0 z-[70] hidden items-center justify-center p-3 sm:p-6 bg-black/90" role="dialog" aria-modal="true" aria-label="Visor de fotos">
+    <button id="lb-x" type="button" aria-label="Cerrar" class="absolute top-3 right-3 w-12 h-12 rounded-xl bg-white/15 hover:bg-white/25 text-white text-2xl leading-none">&times;</button>
+    <button id="lb-p" type="button" aria-label="Foto anterior" class="absolute left-2 sm:left-5 top-1/2 -translate-y-1/2 w-12 h-12 rounded-xl bg-white/15 hover:bg-white/25 text-white text-2xl">&#8249;</button>
+    <button id="lb-n" type="button" aria-label="Foto siguiente" class="absolute right-2 sm:right-5 top-1/2 -translate-y-1/2 w-12 h-12 rounded-xl bg-white/15 hover:bg-white/25 text-white text-2xl">&#8250;</button>
+    <figure class="max-w-3xl w-full max-h-full flex flex-col items-center">
+      <img id="lb-img" src="" alt="" class="max-h-[75vh] w-auto max-w-full rounded-2xl object-contain" />
+      <figcaption class="mt-3 text-center"><span id="lb-cat" class="block text-[11px] font-extrabold uppercase tracking-wide text-emerald-300"></span><span id="lb-t" class="block text-sm sm:text-base font-semibold text-white"></span><span id="lb-c" class="block text-xs text-white/60 mt-1"></span></figcaption>
+    </figure>
+  </div>
+
+  <div id="case-modal" class="fixed inset-0 z-[60] hidden items-center justify-center p-4 bg-forest/70 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-white rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border border-borderSoft relative max-h-[90vh] overflow-y-auto">
+      <button id="close-case-modal" type="button" aria-label="Cerrar detalle del caso" class="absolute top-5 right-5 w-11 h-11 rounded-xl bg-alabaster border border-borderSoft flex items-center justify-center text-forest hover:bg-borderSoft/50 transition-colors">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
+      </button>
+
+      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-xs font-semibold text-emeraldBrand mb-3">
+        Activo · San Roque, Sahagún, Córdoba
+      </span>
+      <h3 id="modal-title" class="font-display font-extrabold text-2xl text-forest pr-12">EcoAcción San Roque</h3>
+      <p class="mt-3 text-sm text-slateMuted leading-relaxed">
+        Plataforma web interactiva de educación ambiental para fortalecer la cultura del reciclaje y la reutilización en el barrio. Muestra cómo Cartonet aborda una necesidad local real con una interfaz clara y sin barreras técnicas.
+      </p>
+
+      <div class="mt-5 bg-alabaster rounded-2xl p-4 border border-borderSoft text-sm space-y-3">
+        <div>
+          <p class="font-bold text-forest">Qué incluye</p>
+          <ul class="mt-1.5 list-disc pl-5 space-y-1 text-slateMuted">
+            <li>Guía “Aprende a reciclar” y herramienta “¿Esto se puede reciclar?”</li>
+            <li>Proyectos paso a paso en “Reutiliza y transforma”</li>
+            <li>Veinte microtalleres con evaluación y retroalimentación inmediata</li>
+            <li>Un medidor del estado del ambiente que cambia con cada respuesta</li>
+            <li>59 ideas para reutilizar, con ranking, fotos y reseñas de la comunidad</li>
+            <li>Centro “El planeta hoy” con datos de Sahagún en vivo y fuentes citadas</li>
+            <li>Progreso guardado en el propio dispositivo</li>
+          </ul>
+        </div>
+        <p><strong class="text-forest">Objetivo:</strong> <span class="text-slateMuted">Educar en separación y reutilización de residuos y documentar el cambio del barrio.</span></p>
+        <p><strong class="text-forest">Componentes:</strong> <span class="text-slateMuted">Guía web móvil + folletos de material reutilizado con QR + documentación audiovisual.</span></p>
+        <p><strong class="text-forest">Impacto:</strong> <span class="text-slateMuted">Impacto esperado: hábitos más responsables y participación comunitaria. Aún no se publican cifras medidas.</span></p>
+      </div>
+
+      <div class="mt-6 flex flex-col sm:flex-row gap-3">
+        <a href="https://juanvega22.github.io/ecoaccion-san-roque/" target="_blank" rel="noopener noreferrer" class="sm:flex-1 inline-flex items-center justify-center h-12 px-5 rounded-xl bg-emeraldBrand text-white text-sm font-semibold hover:bg-forest transition-colors">
+          Visitar EcoAcción San Roque
+        </a>
+        <a href="#contacto" id="modal-contact-cta" class="sm:flex-1 inline-flex items-center justify-center h-12 px-5 rounded-xl bg-white border border-borderSoft text-forest text-sm font-semibold hover:border-forest/40 transition-colors">
+          Quiero algo similar
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       JAVASCRIPT: solo interactividad (el contenido está escrito en el HTML)
+  ========================================================== -->
+  <script>
+    /* ============================================================
+       CONFIGURACIÓN (ver LEEME.txt)
+       - web3formsKey: clave pública de Web3Forms (gratis en web3forms.com).
+       - formspreeUrl: alternativa (https://formspree.io/f/xxxx).
+       Si ambas están vacías, "Enviar por correo" abre la app de correo.
+       ============================================================ */
+    const CONFIG = {
+      email: 'cartonet195@gmail.com',
+      whatsapp: '573006907107',
+      web3formsKey: '',
+      formspreeUrl: ''
+    };
+
+    document.documentElement.classList.add('js');
+
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Menú móvil con cierre automático al tocar un enlace
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('icon-menu-open');
+      const iconClose = document.getElementById('icon-menu-close');
+      const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      const toggleMenu = (forceClose = false) => {
+        const isOpen = forceClose ? false : mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden', !isOpen);
+        iconOpen.classList.toggle('hidden', isOpen);
+        iconClose.classList.toggle('hidden', !isOpen);
+        menuBtn.setAttribute('aria-expanded', String(isOpen));
+        menuBtn.setAttribute('aria-label', isOpen ? 'Cerrar menú de navegación' : 'Abrir menú de navegación');
+      };
+      menuBtn.addEventListener('click', () => toggleMenu());
+      mobileLinks.forEach(link => link.addEventListener('click', () => toggleMenu(true)));
+      window.matchMedia('(min-width:1024px)').addEventListener('change', () => toggleMenu(true));
+
+      // 2. Animaciones suaves al hacer scroll
+      const revealEls = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries, obs) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -5% 0px' });
+        revealEls.forEach(el => observer.observe(el));
+      } else {
+        revealEls.forEach(el => el.classList.add('is-visible'));
+      }
+
+      // 3. Modal del caso EcoAcción San Roque
+      const caseModal = document.getElementById('case-modal');
+      const openModalBtn = document.getElementById('open-case-modal');
+      const closeModalBtn = document.getElementById('close-case-modal');
+      const modalContactCta = document.getElementById('modal-contact-cta');
+
+      const closeModal = () => {
+        caseModal.classList.add('hidden');
+        caseModal.classList.remove('flex');
+        document.body.classList.remove('overflow-hidden');
+        openModalBtn.focus();
+      };
+      openModalBtn.addEventListener('click', () => {
+        caseModal.classList.remove('hidden');
+        caseModal.classList.add('flex');
+        document.body.classList.add('overflow-hidden');
+        closeModalBtn.focus();
+      });
+      closeModalBtn.addEventListener('click', closeModal);
+      modalContactCta.addEventListener('click', () => {
+        caseModal.classList.add('hidden'); caseModal.classList.remove('flex'); document.body.classList.remove('overflow-hidden');
+      });
+      caseModal.addEventListener('click', e => { if (e.target === caseModal) closeModal(); });
+      document.addEventListener('keydown', e => { if (e.key === 'Escape' && !caseModal.classList.contains('hidden')) closeModal(); });
+
+
+      // 3b. Galería de evidencia: filtros y visor (mismo formato que EcoAcción)
+      (function () {
+        const lista = document.getElementById('gal-lista');
+        if (!lista) return;
+        const chips = document.querySelectorAll('.gal-chip');
+        const box = document.getElementById('lb'), img = document.getElementById('lb-img');
+        let visibles = [], pos = 0, ultimo = null;
+        const todas = () => Array.from(lista.querySelectorAll('li'));
+        chips.forEach(ch => ch.addEventListener('click', () => {
+          const c = ch.dataset.c;
+          chips.forEach(x => {
+            const on = x === ch;
+            x.setAttribute('aria-pressed', on);
+            x.className = 'gal-chip min-h-[44px] px-4 rounded-xl border text-sm font-bold transition-colors ' + (on ? 'bg-forest text-white border-forest' : 'bg-white text-forest border-borderSoft hover:bg-alabaster');
+          });
+          todas().forEach(li => li.classList.toggle('hidden', c !== 'Todas' && li.dataset.cat !== c));
+        }));
+        const pinta = () => {
+          const li = visibles[pos], b = li.querySelector('button'), im = li.querySelector('img');
+          img.src = im.getAttribute('src'); img.alt = im.alt;
+          document.getElementById('lb-cat').textContent = li.dataset.cat;
+          document.getElementById('lb-t').textContent = im.alt;
+          document.getElementById('lb-c').textContent = (pos + 1) + ' de ' + visibles.length;
+        };
+        const abre = li => {
+          visibles = todas().filter(x => !x.classList.contains('hidden'));
+          pos = visibles.indexOf(li); ultimo = li.querySelector('button'); pinta();
+          box.classList.remove('hidden'); box.classList.add('flex'); document.body.classList.add('overflow-hidden');
+          document.getElementById('lb-x').focus();
+        };
+        const cierra = () => { box.classList.add('hidden'); box.classList.remove('flex'); document.body.classList.remove('overflow-hidden'); ultimo && ultimo.focus(); };
+        const mueve = d => { pos = (pos + d + visibles.length) % visibles.length; pinta(); };
+        lista.addEventListener('click', e => { const b = e.target.closest('button.gal-foto'); if (b) abre(b.closest('li')); });
+        document.getElementById('lb-x').addEventListener('click', cierra);
+        document.getElementById('lb-p').addEventListener('click', () => mueve(-1));
+        document.getElementById('lb-n').addEventListener('click', () => mueve(1));
+        box.addEventListener('click', e => { if (e.target === box) cierra(); });
+        document.addEventListener('keydown', e => {
+          if (box.classList.contains('hidden')) return;
+          if (e.key === 'Escape') cierra(); else if (e.key === 'ArrowLeft') mueve(-1); else if (e.key === 'ArrowRight') mueve(1);
+        });
+      })();
+
+      // 4. Formulario: validación, envío por correo (Web3Forms/Formspree) y WhatsApp
+      const form = document.getElementById('contact-form');
+      const feedback = document.getElementById('form-feedback');
+      const btnWhatsapp = document.getElementById('btn-whatsapp');
+      const submitBtn = document.getElementById('btn-submit-email');
+
+      const showFeedback = (message, type = 'success') => {
+        feedback.textContent = message;
+        feedback.classList.remove('hidden', 'bg-emerald-50', 'text-emeraldBrand', 'border', 'border-emerald-200', 'bg-red-50', 'text-red-800', 'border-red-200', 'bg-alabaster', 'text-charcoal');
+        if (type === 'success') feedback.classList.add('bg-emerald-50', 'text-emeraldBrand', 'border', 'border-emerald-200');
+        else if (type === 'info') feedback.classList.add('bg-alabaster', 'text-charcoal', 'border', 'border-borderSoft');
+        else feedback.classList.add('bg-red-50', 'text-red-800', 'border', 'border-red-200');
+      };
+
+      const validateForm = () => {
+        let isValid = true;
+        const rules = [
+          { id: 'nombre', msg: 'Por favor escribe tu nombre.', ok: v => v.length >= 2 },
+          { id: 'contacto-dato', msg: 'Escribe un correo o un teléfono válido.', ok: v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v) || v.replace(/\D/g, '').length >= 7 },
+          { id: 'mensaje', msg: 'Cuéntanos un poco más sobre tu reto (mínimo 10 caracteres).', ok: v => v.length >= 10 }
+        ];
+        let firstBad = null;
+        rules.forEach(({ id, msg, ok }) => {
+          const input = document.getElementById(id);
+          const errorEl = input.parentElement.querySelector('.field-error');
+          if (!ok(input.value.trim())) {
+            isValid = false;
+            firstBad = firstBad || input;
+            input.classList.add('border-red-600');
+            input.setAttribute('aria-invalid', 'true');
+            errorEl.textContent = msg;
+            errorEl.classList.remove('hidden');
+          } else {
+            input.classList.remove('border-red-600');
+            input.removeAttribute('aria-invalid');
+            errorEl.classList.add('hidden');
+          }
+        });
+        if (firstBad) firstBad.focus();
+        return isValid;
+      };
+
+      const datos = () => ({
+        nombre: document.getElementById('nombre').value.trim(),
+        contacto: document.getElementById('contacto-dato').value.trim(),
+        tipo: document.getElementById('tipo-proyecto').value,
+        mensaje: document.getElementById('mensaje').value.trim()
+      });
+      const resumen = d => `Hola Cartonet, soy ${d.nombre} (${d.contacto}).\nMe interesa: ${d.tipo}.\n\nMensaje: ${d.mensaje}`;
+
+      ['nombre', 'contacto-dato', 'mensaje'].forEach(id => {
+        document.getElementById(id).addEventListener('input', e => {
+          e.target.classList.remove('border-red-600');
+          e.target.removeAttribute('aria-invalid');
+          e.target.parentElement.querySelector('.field-error').classList.add('hidden');
+        });
+      });
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        if (!validateForm()) { showFeedback('Revisa los campos marcados en rojo.', 'error'); return; }
+        if (document.getElementById('botcheck').value) return; // anti-spam
+        const d = datos();
+        const subject = 'Proyecto con Cartonet: ' + d.tipo;
+
+        // Sin servicio configurado: se abre la app de correo como respaldo
+        if (!CONFIG.web3formsKey && !CONFIG.formspreeUrl) {
+          showFeedback('Abriendo tu app de correo…', 'info');
+          location.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(resumen(d))}`;
+          return;
+        }
+
+        const original = submitBtn.innerHTML;
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Enviando…';
+        try {
+          let response;
+          if (CONFIG.web3formsKey) {
+            response = await fetch('https://api.web3forms.com/submit', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+              body: JSON.stringify({ access_key: CONFIG.web3formsKey, subject, from_name: 'Sitio Cartonet', name: d.nombre, contact: d.contacto, project_type: d.tipo, message: d.mensaje, botcheck: '' })
+            });
+          } else {
+            response = await fetch(CONFIG.formspreeUrl, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+              body: JSON.stringify({ name: d.nombre, contact: d.contacto, project_type: d.tipo, message: d.mensaje, _subject: subject })
+            });
+          }
+          const json = await response.json().catch(() => ({}));
+          if (response.ok && json.success !== false) {
+            showFeedback('¡Gracias, ' + d.nombre.split(' ')[0] + '! Recibimos tu mensaje y te responderemos pronto.', 'success');
+            form.reset();
+          } else {
+            throw new Error('fallo');
+          }
+        } catch (err) {
+          showFeedback('No pudimos enviar tu mensaje. Inténtalo de nuevo o escríbenos por WhatsApp o a ' + CONFIG.email + '.', 'error');
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = original;
+        }
+      });
+
+      btnWhatsapp.addEventListener('click', () => {
+        if (!validateForm()) { showFeedback('Completa tu nombre, contacto y mensaje para abrir WhatsApp con el texto listo.', 'error'); return; }
+        showFeedback('Abriendo WhatsApp…', 'info');
+        const url = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(resumen(datos()))}`;
+        const w = window.open(url, '_blank', 'noopener,noreferrer');
+        if (!w) location.href = url;
+      });
+    });
+  </script>
+</body>
+</html>
